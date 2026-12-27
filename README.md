@@ -1,9 +1,9 @@
 ### Hi there, I'm Praneet <img src="https://raw.githubusercontent.com/vayalalipraneet/vayalalipraneet/main/wave.gif" width="30px">
 <!--[website]--> 
 
-## Currently a Flight Simulation Engineer at Volocopter GmbH!
+## Currently a Sr. GNC Engineer at Archer Aviation GmbH!
 
-I am an aerospace engineer with a passion for aviation pursuing advancements in the field of flight dynamics and control on VTOL aircraft. Current work focuses on development of VoloCity Flight Simulator in order to ensure its functional scope for type certification of the VoloCity aircraft.
+I am an aerospace engineer with a passion for aviation pursuing advancements in the field of flight dynamics and control on VTOL aircraft. Current work focuses on development of flight controls of the Midnight aircraft at Archer.
 
 - 🌱 My area of expertise is Flight Dynamics and Control | Modeling & Simulation | Handling Qualities | Flight Mechanics | Aeroelasticity
 - 🌐 Visit my [portfolio website](https://vayalalipraneet.github.io) to find out more on the exciting things I am working on.
